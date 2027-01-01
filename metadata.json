@@ -1,0 +1,6 @@
+{
+  "name": "StayOnTrack",
+  "description": "A lightweight, offline-first daily habit tracker with crisp rounded cards, playful pop accents, weekly and monthly time-of-day charts, local reminders, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
